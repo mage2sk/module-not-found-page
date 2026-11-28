@@ -6,6 +6,8 @@ It is meant for store owners who want visitors landing on a dead link to find th
 
 Product page: [kishansavaliya.com/magento-2-not-found-page.html](https://kishansavaliya.com/magento-2-not-found-page.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Editable heading and subheading text.
